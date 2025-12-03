@@ -1,0 +1,13 @@
+
+.con_sec {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.con_sec h1{
+    font-size: 48px;
+    font-weight: 800;
+    max-width: 80%;
+}
+.con_sec p{
+    font-weight: 500;
+}
